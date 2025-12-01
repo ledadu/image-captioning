@@ -1,0 +1,23 @@
+# Python
+*.pyc
+__pycache__/
+venv/
+
+# Environment variables
+.env
+
+# Docker
+.docker/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Batch outputs (optional - commentez si vous voulez versionner les descriptions)
+batches/*

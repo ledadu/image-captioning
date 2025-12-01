@@ -1,0 +1,4 @@
+{
+  "model": "openai/gpt-4o",
+  "prompt": "Describe this image in detail. Focus on the main subjects, colors, composition, and atmosphere. Keep the description concise but informative."
+}

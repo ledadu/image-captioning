@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  image-captioning:
+    build: .
+    container_name: image-captioning
+    volumes:
+      - ./batches:/app/batches
+      - ./batch_caption.py:/app/batch_caption.py
+    env_file:
+      - .env
+    environment:
+      - PYTHONUNBUFFERED=1
+    command: tail -f /dev/null  # Keep container running
